@@ -58,3 +58,8 @@ Ce schéma est conceptuel : la validation métier et la persistance doivent pré
 Il ne s'agit pas d'une validation HL7 complète ou d'une certification FHIR/IHE. Les répétitions complexes, groupes, extensions, nomenclatures, fuseaux horaires partiels, codages spécialisés et profils nationaux ne sont pas implémentés. Ne pas utiliser pour des décisions cliniques ou des données réelles sans qualification, validation par un validateur FHIR officiel, revue métier et sécurité.
 
 **Redha Ferdi — Infrastructure & Operations / Healthcare Interoperability / Cybersecurity**
+
+## Interface de démonstration
+
+[Ouvrir le tableau de bord](dashboard/index.html) en local après téléchargement du dépôt (double-clic sur le fichier HTML). Aucun serveur, compte, dépendance externe ni accès réseau requis. Les indicateurs utilisent les exemples existants ; les résultats ne représentent pas un système réel.
+
