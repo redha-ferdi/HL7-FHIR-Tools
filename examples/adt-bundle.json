@@ -1,0 +1,50 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "urn:uuid:2b516dcb-bad1-589c-be72-32708fb2566f",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "2b516dcb-bad1-589c-be72-32708fb2566f",
+        "identifier": [
+          {
+            "system": "https://example.invalid/id/patient/DEMO",
+            "value": "DEMO-P001"
+          }
+        ],
+        "name": [
+          {
+            "family": "SYNTHETIQUE",
+            "given": [
+              "Patient"
+            ]
+          }
+        ],
+        "birthDate": "1990-01-01",
+        "gender": "unknown"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:aac4f36c-dd2f-57e7-8079-21216153cd99",
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "aac4f36c-dd2f-57e7-8079-21216153cd99",
+        "identifier": [
+          {
+            "system": "https://example.invalid/id/encounter/DEMO",
+            "value": "VISIT-DEMO-001"
+          }
+        ],
+        "status": "in-progress",
+        "class": {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code": "IMP"
+        },
+        "subject": {
+          "reference": "urn:uuid:2b516dcb-bad1-589c-be72-32708fb2566f"
+        }
+      }
+    }
+  ]
+}

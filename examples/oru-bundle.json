@@ -1,0 +1,76 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "urn:uuid:2b516dcb-bad1-589c-be72-32708fb2566f",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "2b516dcb-bad1-589c-be72-32708fb2566f",
+        "identifier": [
+          {
+            "system": "https://example.invalid/id/patient/DEMO",
+            "value": "DEMO-P001"
+          }
+        ],
+        "name": [
+          {
+            "family": "SYNTHETIQUE",
+            "given": [
+              "Patient"
+            ]
+          }
+        ],
+        "birthDate": "1990-01-01",
+        "gender": "unknown"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:353a7715-9fe2-53e0-bba3-ad8158351e39",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "353a7715-9fe2-53e0-bba3-ad8158351e39",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "code": "DEMO-NUM",
+              "display": "Valeur numerique fictive",
+              "system": "https://example.invalid/codes/observation"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "urn:uuid:2b516dcb-bad1-589c-be72-32708fb2566f"
+        },
+        "valueQuantity": {
+          "value": 42.5,
+          "unit": "unite",
+          "system": "http://unitsofmeasure.org",
+          "code": "1"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:25170125-57ef-59f9-ba30-573b175ac0b6",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "25170125-57ef-59f9-ba30-573b175ac0b6",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "code": "DEMO-TEXT",
+              "display": "Commentaire fictif",
+              "system": "https://example.invalid/codes/observation"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "urn:uuid:2b516dcb-bad1-589c-be72-32708fb2566f"
+        },
+        "valueString": "Simulation|non clinique"
+      }
+    }
+  ]
+}
