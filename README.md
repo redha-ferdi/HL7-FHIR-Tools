@@ -1,5 +1,11 @@
 # HL7 & FHIR Tools | Redha Ferdi
 
+<!-- pinkred:identity:start -->
+**pinkred Healthcare Interoperability Lab — Redha Ferdi**
+
+*Architecture SI santé · Interopérabilité, intégration et sécurité*
+<!-- pinkred:identity:end -->
+
 Interopérabilité des SI de santé • HL7 v2.5 • FHIR R4 • IHE PAM • Intégration applicative
 
 Ce laboratoire valorise mon expérience d'intégration de systèmes métiers dans la santé : ADT, SIU, ORM, ORU, intégration HL7 et orchestration d'interfaces dans des environnements critiques.
@@ -67,6 +73,8 @@ Il ne s'agit pas d'une validation HL7 complète ou d'une certification FHIR/IHE.
 Projet personnel de démonstration technique, développé dans le cadre de ma veille technologique et de ma démarche d'amélioration continue. Les scénarios sont documentés et validés dans un environnement de laboratoire contrôlé.
 
 La validation porte exclusivement sur les scénarios explicitement testés ; les limites, prérequis et éléments non testés restent indiqués dans la documentation.
+
+**Redha Ferdi — Infrastructure & Operations / IT Architecture / Cybersecurity**
 
 **Redha Ferdi | pinkred**
 <!-- pinkred:signature:end -->
